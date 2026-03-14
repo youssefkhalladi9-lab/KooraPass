@@ -1,0 +1,58 @@
+.ticket-info , .buy-info{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.select {
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.buy-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    text-decoration: none;
+    background-color: #4CAF50;
+    color: #fff;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    transition: color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #437946;
+    color: #333;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+#quanstyle {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+#quanstyle:focus {
+    border-color: #4CAF50;
+}
+
